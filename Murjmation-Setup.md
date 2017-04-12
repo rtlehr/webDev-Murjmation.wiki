@@ -9,3 +9,5 @@ var murjmation;
 
 murjmation = new Murjmation();
 ```
+
+Next we preload all the assets we need for the course.  We use **preload.js** (http://www.createjs.com/preloadjs) to accomplish this. 
