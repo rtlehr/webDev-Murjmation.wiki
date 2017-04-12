@@ -26,3 +26,19 @@ $(document).ready(function() {
 
 });
 ```
+
+## setDefaultDuration
+
+This is used to set the duration a transition plays from the time it starts to the time it ends.
+
+**Type** - Number
+
+**Default** - 1 second
+
+Sample - change the duration to 1.5 seconds
+
+```sh
+
+murjmation.setDefaultDuration(1.5);
+
+'''
