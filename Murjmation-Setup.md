@@ -77,3 +77,31 @@ To play a sprite animation the animation must be defined.
 murjmation.addSpriteSheetAnimation("nameOfSpriteSheet", "nameOfSpriteSheetAnimation", [FRAMES], FPS, loop, "endOfAnimationCallback");
 
 ```
+
+## Adding pages
+
+The main course loads _pages_ into _groups_ to create a single page application.  
+
+### Create a group
+
+If you do not define a group, one will be created for you and all pages below will be loaded into that group
+
+**groupName** - name of the group
+
+```sh
+
+murjmation.addGroup("groupName");
+
+```
+
+### Create a group
+
+Pages are loaded into the last group created.  Load a page with the code below
+
+**relativePathToThePage.html** - pages are created with normal HTML code
+
+```sh
+
+murjmation.addPage("relativePathToThePage.html");;
+
+```
