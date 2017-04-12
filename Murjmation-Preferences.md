@@ -5,12 +5,7 @@ There are several preferences you can set before the the course starts. The pref
 ```sh
 $(document).ready(function() {
 
-    console.log("murjmation-setup ready");
-    /*********************
-     * 
-     * Murjmation preferences
-     *
-     **********************/
+    //Murjmation preferences
 
     //Sets the default duration of the elements
     murjmation.setDefaultDuration(1.5);
