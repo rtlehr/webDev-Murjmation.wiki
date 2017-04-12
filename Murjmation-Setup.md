@@ -105,3 +105,28 @@ Pages are loaded into the last group created.  Load a page with the code below
 murjmation.addPage("relativePathToThePage.html");;
 
 ```
+
+## Kick-off function
+
+If there is anything that needs to be done after everything is loaded and the course is set then create a *initInteractions()* function and place the items in there.
+
+```sh
+
+function initInteractions() {
+
+    //allows for tool tips - can be removed if you are not using tooltips
+    $(document).tooltip();
+    
+    //add next and previous button functionality
+    $(".mm-next").click(function() {
+
+        murjmation.nextPage();
+    });
+
+    $(".mm-prev").click(function() {
+        murjmation.prevPage();
+    });
+
+}
+
+```
