@@ -42,3 +42,19 @@ Sample - change the duration to 1.5 seconds
 murjmation.setDefaultDuration(1.5);
 
 ```
+
+## setDefaultEase
+
+This is used to change the greensock ease in of the transition.
+
+**Type** - String
+
+**Default** - Linear.easeNone (see https://greensock.com/ease-visualizer for ease examples
+
+Sample - change the ease to Linear.easeIn
+
+```sh
+
+murjmation.setDefaultEase("Linear.easeIn");
+
+```
