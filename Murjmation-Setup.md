@@ -130,3 +130,33 @@ function initInteractions() {
 }
 
 ```
+
+## To begin the course
+
+The course is kicked off with a jquery document.ready function
+
+```sh
+
+$(document).ready(function() {
+
+    console.log("murjmation-setup ready");
+
+    //Sets the default duration of the elements
+    murjmation.setDefaultDuration(1.5);
+
+    //The div where the content is loaded
+    murjmation.setScreen($("#screen"));
+
+    //Messages turned on to show internal webmation information
+    murjmation.messagesOn(0);
+
+    //Begin loading the assets
+    mmpl.load();
+
+    //Show the progress bar
+    murjmation.progressbar.show();
+    murjmation.progressbar.setLable("Loading assets");
+
+});
+
+```
