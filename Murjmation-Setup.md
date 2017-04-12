@@ -60,7 +60,7 @@ murjmation.addSpriteSheet("nameOfSpriteSheet", "assets/images/spriteSheet.json")
 
 To play a sprite animation the animation must be defined.
 
-**nameOfSpriteSheet** - The name of the sprite sheet being used, defined using **murjmation.addSpriteSheet()**
+**nameOfSpriteSheet** - The name of the sprite sheet being used, defined using murjmation.addSpriteSheet()
 
 **nameOfSpriteSheetAnimation** - The name of the animation used in the course
 
