@@ -61,13 +61,13 @@ murjmation.setDefaultEase("Linear.easeIn");
 
 ## setScreen
 
-If the Screen <DIV> ID should be something other than #screen.  If you change this, be sure the <div> id has the same name.
+If the Screen <DIV> ID should be something other than \#screen.  If you change this, be sure the <div> id has the same name.
 
 **Type** - String
 
-**Default** - #screen
+**Default** - \#screen
 
-Sample - change the #screen id to #myScreen
+Sample - change the \#screen id to \#myScreen
 
 ```sh
 
