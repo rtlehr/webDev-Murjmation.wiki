@@ -11,3 +11,7 @@ murjmation = new Murjmation();
 ```
 
 Next we preload all the assets we need for the course.  We use **preload.js** (http://www.createjs.com/preloadjs) to accomplish this. 
+
+The instance of preload.js is created in **assets/js/murjmation/murjmation.js** on line **4838**
+
+The functions used to use the loading bar fall after that line
