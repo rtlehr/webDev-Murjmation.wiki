@@ -41,4 +41,4 @@ Sample - change the duration to 1.5 seconds
 
 murjmation.setDefaultDuration(1.5);
 
-'''
+```
