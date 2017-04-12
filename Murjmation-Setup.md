@@ -57,3 +57,18 @@ murjmation.addSpriteSheet("nameOfSpriteSheet", "assets/images/spriteSheet.json")
 ```
 
 ### Defining a sprite sheet animation
+
+To play a sprite animation the animation must be defined.
+
+**nameOfSpriteSheet** - The name of the sprite sheet being used, defined using **murjmation.addSpriteSheet()**
+**nameOfSpriteSheetAnimation** - The name of the animation used in the course
+**[FRAMES]** - an array of the frames used from the .json file for this animation
+**FPS** - Frames per second to play the animation
+**loop** - Boolean, true = loop the animation after it's played, false = no loop
+**endOfAnimationCallback** - JS function to call every time the animation gets to it's last frame
+
+```sh
+
+murjmation.addSpriteSheetAnimation("nameOfSpriteSheet", "nameOfSpriteSheetAnimation", [FRAMES], FPS, loop, "endOfAnimationCallback");
+
+```
