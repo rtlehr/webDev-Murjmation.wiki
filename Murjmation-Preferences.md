@@ -71,6 +71,24 @@ Sample - change the \#screen id to \#myScreen
 
 ```sh
 
-murjmation. setScreen("myScreen");
+murjmation.setScreen("myScreen");
+
+```
+
+## messageOn
+
+messageOn is a way to get feedback about what the Murjmation framework is doing.  The options are 0-3, 0 turns the messages of and 1 - 3 gives you more detailed information the higher the number.
+
+To see the message, open the browsers console.
+
+**Type** - Number
+
+**Default** - 0
+
+Sample - Show the highest level of message detail
+
+```sh
+
+murjmation.messageOn(0);
 
 ```
