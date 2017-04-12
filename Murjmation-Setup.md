@@ -26,3 +26,17 @@ To preload an asset use the following code in the **assets/js/murjmation/murjmat
 mmpl.loadFile("assets/images/buttonReplay.png", false);
 
 ```
+
+## Loading and defining sounds to be used in the course
+
+You can use sounds by sampling calling the name set up while loading them.  Sounds files should include .mp3, .ogg, and .wav format
+
+*nameOfSound* - the name of the sound used to play the sound in the course
+
+*notice* the path to the sound files does *NOT* include the extensions
+
+```sh
+
+murjmation.addSound("nameOfSound", "assets/sounds/soundFileName");
+
+```
