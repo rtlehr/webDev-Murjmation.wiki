@@ -94,7 +94,7 @@ murjmation.addGroup("groupName");
 
 ```
 
-### Create a group
+### Create new pages
 
 Pages are loaded into the last group created.  Load a page with the code below
 
