@@ -49,12 +49,28 @@ This is used to change the greensock ease in of the transition.
 
 **Type** - String
 
-**Default** - Linear.easeNone (see https://greensock.com/ease-visualizer for ease examples
+**Default** - Linear.easeNone (see https://greensock.com/ease-visualizer for ease examples)
 
 Sample - change the ease to Linear.easeIn
 
 ```sh
 
 murjmation.setDefaultEase("Linear.easeIn");
+
+```
+
+## setScreen
+
+If the Screen <DIV> ID should be something other than #screen.  If you change this, be sure the <div> id has the same name.
+
+**Type** - String
+
+**Default** - #screen
+
+Sample - change the #screen id to #myScreen
+
+```sh
+
+murjmation. setScreen("myScreen");
 
 ```
