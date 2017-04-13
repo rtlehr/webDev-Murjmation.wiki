@@ -13,17 +13,17 @@ murjmation = new Murjmation();
 ```
 
 ## Preload assits
-Next we preload all the assets we need for the course.  We use **preload.js** (http://www.createjs.com/preloadjs) to accomplish this. 
+We preload all the assets we need for the course.  We use **preload.js** (http://www.createjs.com/preloadjs) to accomplish this. 
 
 The instance of preload.js is created in **assets/js/murjmation/murjmation.js** on line **4838**
 
 The functions for **preload.js** to use the loading bar fall after that line (you can make custom preload bars, we'll discuss that later)
 
-To preload an asset use the following code in the **assets/js/murjmation/murjmation-setup.js file
+To preload an asset
 
 ```sh
 
-mmpl.loadFile("assets/images/buttonReplay.png", false);
+mmpl.loadFile("relativePathToAsset", false);
 
 ```
 
