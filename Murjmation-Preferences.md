@@ -20,7 +20,6 @@ $(document).ready(function() {
     mmpl.load();
 
     //Show the progress bar
-    // $("#progressBar").progressbar({});
     murjmation.progressbar.show();
     murjmation.progressbar.setLable("Loading assets");
 
