@@ -8,10 +8,11 @@ It's important to understand the order the callbacks get called
 1. Custom page in callback
 1. murjmationElementIn
 1. custom element in callback
-1. murjmationElementOut
 1. custom element out callback
-1. murjmationPageOut
+1. murjmationElementOut
 1. Custom page out callback
+1. murjmationPageOut
+
 
 ## Course Callbacks 
 
