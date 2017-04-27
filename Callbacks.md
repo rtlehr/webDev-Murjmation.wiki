@@ -1,4 +1,4 @@
-A callback is a JavaScript function that exists in the window scope that gets called after an event.
+A callback is a JavaScript function that exists in the **window** scope that gets called after an event.
 
 ## Order Callbacks are called
 
