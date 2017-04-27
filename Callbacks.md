@@ -13,7 +13,6 @@ It's important to understand the order the callbacks get called
 1. Custom page out callback
 1. murjmationPageOut
 
-
 ## Course Callbacks 
 
 There are four callbacks that, if they exist, get called every time an action happens.  
@@ -95,7 +94,23 @@ function to be called when the PAGE out sound is finished playing
 
 **mm-inCallback**
 
+function to be called when a Murjmation element is finished in transitioning
+
+```sh
+
+     mm-inCallback ="nameOfFunction"
+
+```
+
 **mm-outCallback**
+
+function to be called when a Murjmation element is finished out transitioning
+
+```sh
+
+     mm-outCallback="nameOfFunction"
+
+```
 
 ## Javascript callbacks
 
