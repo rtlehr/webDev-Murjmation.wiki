@@ -88,9 +88,9 @@ These are Javascript functions that can add a callback to an element using code.
 
 add a click to a Murjmation element
 
- * @param {String} elementID - ID of the element to be used
- * @param {String} callback - javascript function to call (Function MUST live in the window scope) You can add params to the callback by adding (param1,param1,...) after the call back name
- * @param {String} pageName - Name of page element lives in (optional)
+ elementID {string} - ID of the element to be used
+ callback {string} - javascript function to call (Function MUST live in the window scope) You can add params to the callback by adding (param1,param1,...) after the call back name
+ pageName {string} - Name of page element lives in (optional)
 
 ```sh
 
