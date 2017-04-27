@@ -68,7 +68,7 @@ These are callbacks you put directly on the element who's action calls them
 
 **mm-inSoundCallback**
 
-Call a function when a sound starts playing
+function to be called when the PAGE in sound is finished playing
 
 ```sh
 
@@ -78,6 +78,13 @@ Call a function when a sound starts playing
 
 **mm-outSoundCallback**
 
+function to be called when the PAGE out sound is finished playing
+
+```sh
+
+     mm-outSoundCallback="nameOfFunction"
+
+```
 
 **mm-pageincallback**
 
