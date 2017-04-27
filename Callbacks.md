@@ -62,7 +62,9 @@ Called every time a page moves out of the SCREEN DIV
 
 ```
 
-## Custom callbacks
+## Element callbacks
+
+These are callbacks you put directly on the element who's action calls them
 
 **mm-inSoundCallback**
 
@@ -77,3 +79,24 @@ Called every time a page moves out of the SCREEN DIV
 **mm-inCallback**
 
 **mm-outCallback**
+
+## Javascript callbacks
+
+These are Javascript functions that can add a callback to an element using code.
+
+**addOnClickCallback("elementID","functionToCall()","pageName")**
+
+add a click to a Murjmation element
+
+ * @param {String} elementID - ID of the element to be used
+ * @param {String} callback - javascript function to call (Function MUST live in the window scope) You can add params to the callback by adding (param1,param1,...) after the call back name
+ * @param {String} pageName - Name of page element lives in (optional)
+
+```sh
+
+     function addElement()
+     {
+          addOnClickCallback(elementID,functionToCall,pageName);
+     }
+
+```
