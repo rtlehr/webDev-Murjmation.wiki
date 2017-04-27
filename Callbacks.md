@@ -61,3 +61,19 @@ Called every time a page moves out of the SCREEN DIV
      }
 
 ```
+
+## Custom callbacks
+
+**mm-inSoundCallback**
+
+**mm-outSoundCallback**
+
+**mm-pageincallback**
+
+**mm-pageoutcallback**
+
+**mm-onClickCallback**
+
+**mm-inCallback**
+
+**mm-outCallback**
