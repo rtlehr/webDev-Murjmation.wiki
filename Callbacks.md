@@ -68,7 +68,16 @@ These are callbacks you put directly on the element who's action calls them
 
 **mm-inSoundCallback**
 
+Call a function when a sound starts playing
+
+```sh
+
+     mm-inSoundCallback="nameOfSoundToPlay"
+
+```
+
 **mm-outSoundCallback**
+
 
 **mm-pageincallback**
 
