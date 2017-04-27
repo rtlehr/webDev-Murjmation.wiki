@@ -71,9 +71,12 @@ These are callbacks you put directly on the element who's action calls them
 function to be called when the PAGE in sound is finished playing
 
 ```sh
-
-     mm-inSoundCallback="nameOfSoundToPlay"
-
+     
+     <div id="largeIcon" class="mm-element animin-revealVert mm-animateIn"
+          **mm-inSoundCallback**="nameOfSoundToPlay">
+          CONTENT
+     </div>
+     
 ```
 
 **mm-outSoundCallback**
