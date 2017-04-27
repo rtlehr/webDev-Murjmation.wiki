@@ -73,7 +73,7 @@ function to be called when the PAGE in sound is finished playing
 ```sh
      
      <div id="largeIcon" class="mm-element animin-revealVert mm-animateIn"
-          mm-inSoundCallback="nameOfSoundToPlay">
+          mm-inSoundCallback="nameOfFunctionToCall">
           CONTENT
      </div>
      
@@ -86,7 +86,7 @@ function to be called when the PAGE out sound is finished playing
 ```sh
      
      <div id="largeIcon" class="mm-element animin-revealVert mm-animateIn"
-          mm-outSoundCallback="nameOfSoundToPlay">
+          mm-outSoundCallback="nameOfFunctionToCall">
           CONTENT
      </div>
      
@@ -99,7 +99,7 @@ function to be called when the PAGE in sound is finished playing
 ```sh
      
      <div id="largeIcon" class="mm-element animin-revealVert mm-animateIn"
-          mm-pageincallback="nameOfSoundToPlay">
+          mm-pageincallback="nameOfFunctionToCall">
           CONTENT
      </div>
      
@@ -112,7 +112,7 @@ function to be called when the PAGE in sound is finished playing
 ```sh
      
      <div id="largeIcon" class="mm-element animin-revealVert mm-animateIn"
-          mm-pageoutcallback="nameOfSoundToPlay">
+          mm-pageoutcallback="nameOfFunctionToCall">
           CONTENT
      </div>
      
