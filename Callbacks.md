@@ -73,7 +73,7 @@ function to be called when the PAGE in sound is finished playing
 ```sh
      
      <div id="largeIcon" class="mm-element animin-revealVert mm-animateIn"
-          **mm-inSoundCallback**="nameOfSoundToPlay">
+          mm-inSoundCallback="nameOfSoundToPlay">
           CONTENT
      </div>
      
@@ -84,25 +84,64 @@ function to be called when the PAGE in sound is finished playing
 function to be called when the PAGE out sound is finished playing
 
 ```sh
-
-     mm-outSoundCallback="nameOfFunction"
-
+     
+     <div id="largeIcon" class="mm-element animin-revealVert mm-animateIn"
+          mm-outSoundCallback="nameOfSoundToPlay">
+          CONTENT
+     </div>
+     
 ```
 
 **mm-pageincallback**
 
+function to be called when the PAGE in sound is finished playing
+
+```sh
+     
+     <div id="largeIcon" class="mm-element animin-revealVert mm-animateIn"
+          mm-pageincallback="nameOfSoundToPlay">
+          CONTENT
+     </div>
+     
+```
+
 **mm-pageoutcallback**
 
+function to be called when the PAGE in sound is finished playing
+
+```sh
+     
+     <div id="largeIcon" class="mm-element animin-revealVert mm-animateIn"
+          mm-pageoutcallback="nameOfSoundToPlay">
+          CONTENT
+     </div>
+     
+```
+
 **mm-onClickCallback**
+
+function to be called when the PAGE in sound is finished playing
+
+```sh
+     
+     <div id="largeIcon" class="mm-element animin-revealVert mm-animateIn"
+          mm-onClickCallback="nameOfSoundToPlay">
+          CONTENT
+     </div>
+     
+```
 
 **mm-inCallback**
 
 function to be called when a Murjmation element is finished in transitioning
 
 ```sh
-
-     mm-inCallback ="nameOfFunction"
-
+     
+     <div id="largeIcon" class="mm-element animin-revealVert mm-animateIn"
+          mm-inCallback="nameOfSoundToPlay">
+          CONTENT
+     </div>
+     
 ```
 
 **mm-outCallback**
@@ -110,9 +149,12 @@ function to be called when a Murjmation element is finished in transitioning
 function to be called when a Murjmation element is finished out transitioning
 
 ```sh
-
-     mm-outCallback="nameOfFunction"
-
+     
+     <div id="largeIcon" class="mm-element animin-revealVert mm-animateIn"
+          mm-outCallback="nameOfSoundToPlay">
+          CONTENT
+     </div>
+     
 ```
 
 ## Javascript callbacks
