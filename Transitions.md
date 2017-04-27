@@ -1,3 +1,5 @@
+## Set Up
+
 To make an element move, it must live in the Murjmation world, you do that by adding the class "mm-element" to an HTML element.
 
 ```sh
@@ -45,3 +47,31 @@ If you want the OUT transition to play before the page leaves, add the class "mm
           CONTENT
      </div>
 ```
+
+## Transition types
+
+concealHorz
+concealVert
+fadeIn
+fadeOut
+revealHorz
+revealVert
+scaleIn
+scaleOut
+slideInDown
+slideInLeft
+slideInRight
+slideInUp
+slideOutDown
+slideOutLeft
+slideOutRight
+slideOutUp
+wipeInDown
+wipeInLeft
+wipeInRight
+wipeInUp
+wipeOutDown
+wipeOutLeft
+wipeOutRight
+wipeOutUp
+
