@@ -1,12 +1,23 @@
 A call back is a JavaScript function that gets called after an event.
 
+## Order Callbacks are called
+
+1. murjmationPageIn
+1. Custom page in callback
+1. murjmationElementIn
+1. custom element in callback
+1. murjmationElementOut
+1. custom element out callback
+1. murjmationPageOut
+1. Custom page out callback
+
 ## Course Callbacks 
 
 There are four call backs that happen every time an action happens
 
 **murjmationPageIn**
 
-Every time a page is called
+Called every time a new page moves into the SCREEN DIV
 
 ```sh
 
@@ -17,6 +28,8 @@ Every time a page is called
 ```
 **murjmationElementIn**
 
+Called every time an element moves into its resting place
+
 ```sh
 
      function murjmationElementIn() {
@@ -26,6 +39,8 @@ Every time a page is called
 ```
 **murjmationElementOut**
 
+Called every time an element moves out of its resting place
+
 ```sh
 
      function murjmationElementOut() {
@@ -34,6 +49,8 @@ Every time a page is called
 
 ```
 **murjmationPageOut**
+
+Called every time a page moves out of the SCREEN DIV
 
 ```sh
 
