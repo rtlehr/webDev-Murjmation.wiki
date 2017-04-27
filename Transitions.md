@@ -48,6 +48,11 @@ If you want the OUT transition to play before the page leaves, add the class "mm
      </div>
 ```
 
+### Change the ease type
+
+You can change the ease type of the transition by using the mm-outease and mm-inease attributes
+mm-outease
+
 ## Transition types
 
 **concealHorz**
