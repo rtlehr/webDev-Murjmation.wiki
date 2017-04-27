@@ -51,7 +51,7 @@ If you want the OUT transition to play before the page leaves, add the class "mm
 ### Change the ease type
 
 You can change the ease type of the transition by using the **mm-outease** and **mm-inease** attributes
-mm-outease
+mm-outease.  Look at the Greensock ease types for the eases available.
 
 ```sh
      <div id="elementID" class="mm-element animin-revealVert"
