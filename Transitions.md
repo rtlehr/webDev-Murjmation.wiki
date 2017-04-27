@@ -56,7 +56,11 @@ If you want the OUT transition to play before the page leaves, add the class "mm
 
 **fadeIn**
 
+Fades in the element from 0% opacity to 100%
+
 **fadeOut**
+
+Fades out the element from 100% opacity to 0%
 
 **revealHorz**
 
@@ -64,37 +68,72 @@ If you want the OUT transition to play before the page leaves, add the class "mm
 
 **scaleIn**
 
+Scales in the element from 0% scale to 100% (the origin point is the center of the element)
+
 **scaleOut**
+
+Scales out the element from 100% scale to 0% (the origin point is the center of the element)
 
 **slideInDown**
 
+Moves the element from the outside of the top edge of the elements parent div to it's CSS location
+
 **slideInLeft**
+
+Moves the element from the outside of the right edge of the elements parent DIV to it's CSS location
 
 **slideInRight**
 
+Moves the element from the outside of the left edge of the elements parent DIV to it's CSS location
+
 **slideInUp**
+
+Moves the element from the outside of the bottom edge of the elements parent DIV to it's CSS location
 
 **slideOutDown**
 
+Moves the element from its CSS location to outside the parent DIV bottom edge
+
 **slideOutLeft**
+
+Moves the element from its CSS location to outside the parent DIV left edge
 
 **slideOutRight**
 
+Moves the element from its CSS location to outside the parent DIV right edge
+
 **slideOutUp**
+
+Moves the element from its CSS location to outside the parent DIV top edge
 
 **wipeInDown**
 
+wipes in the element from the top edge to the bottom
+
 **wipeInLeft**
+
+wipes in the element from the right edge to the left
 
 **wipeInRight**
 
+wipes in the element from the left edge to the right
+
 **wipeInUp**
+
+wipes in the element from the bottom edge to the top
 
 **wipeOutDown**
 
+wipes out the element from the top edge to the bottom
+
 **wipeOutLeft**
+
+wipes out the element from the right edge to the left
 
 **wipeOutRight**
 
+wipes out the element from the left edge to the right
+
 **wipeOutUp**
 
+wipes out the element from the bottom edge to the top
