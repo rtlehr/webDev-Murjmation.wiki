@@ -1,4 +1,4 @@
-A call back is a JavaScript function that gets called after an event.
+A callback is a JavaScript function that exists in the window scope that gets called after an event.
 
 ## Order Callbacks are called
 
@@ -15,7 +15,7 @@ It's important to understand the order the callbacks get called
 
 ## Course Callbacks 
 
-There are four call backs that happen every time an action happens
+There are four callbacks that, if they exist, get called every time an action happens.  
 
 **murjmationPageIn**
 
