@@ -2,6 +2,8 @@ A call back is a JavaScript function that gets called after an event.
 
 ## Order Callbacks are called
 
+It's important to understand the order the callbacks get called
+
 1. murjmationPageIn
 1. Custom page in callback
 1. murjmationElementIn
