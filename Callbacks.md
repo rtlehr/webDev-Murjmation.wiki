@@ -14,8 +14,7 @@ Every time a page is called
           console.log("--- murjmationElementOut");
      }
 
-'''
-
+```
 **murjmationElementIn**
 
 ```sh
@@ -24,8 +23,7 @@ Every time a page is called
           console.log("--- murjmationElementIn");
      }
 
-'''
-
+```
 **murjmationElementOut**
 
 ```sh
@@ -34,8 +32,7 @@ Every time a page is called
           console.log("--- murjmationElementOut");
      }
 
-'''
-
+```
 **murjmationPageOut**
 
 ```sh
@@ -44,4 +41,4 @@ Every time a page is called
           console.log("--- murjmationPageOut");
      }
 
-'''
+```
