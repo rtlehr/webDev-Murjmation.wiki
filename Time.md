@@ -2,7 +2,7 @@
 
 add a delay to the elements in and out transition
 
-**mm-duration**
+**mm-duration** (Page level)
 
 controls the amount of time it takes for the page to move into its viewable spot
 
@@ -18,7 +18,7 @@ PAGE CODE
 
 **timeInSeconds** {Number} - 1 = One second 
 
-**mm-normalizeDuration**
+**mm-normalizeDuration** (Page Level)
 
 page level class normalizes the time of the elements.
 
