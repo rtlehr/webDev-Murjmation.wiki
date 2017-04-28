@@ -102,3 +102,45 @@ controls the amount of time it takes a Murjmation element to transition out
 **timeInSeconds** {Number} - 1 = One second 
 
 ***
+
+**mm-intimescale**
+
+Changes the scale of the time an element moves in. A value of 2 would double the default transition time.
+
+```sh
+
+<div id="divID" class="mm-element animin-slideInRight mm-animateIn" 
+     mm-intimescale="time">
+							
+     CONTENT
+
+</div>
+
+</div>
+
+```
+
+**time** {Number} - 0.5 = 50%, 2 = 200% 
+
+***
+
+**mm-outtimescale**
+
+Changes the scale of the time an element moves out. A value of 2 would double the default transition time.
+
+```sh
+
+<div id="divID" class="mm-element animin-slideInRight mm-animateIn" 
+     mm-outtimescale="time">
+							
+     CONTENT
+
+</div>
+
+</div>
+
+```
+
+**time** {Number} - 0.5 = 50%, 2 = 200% 
+
+***
