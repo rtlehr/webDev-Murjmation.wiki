@@ -101,3 +101,40 @@ soundToPlay - name of sound to play
 
 ```
 
+***
+
+**mm-onMouseoutPlay**
+
+Add a sound when the user moves the mouse off of a Murjmation elements
+
+soundToPlay - name of sound to play
+
+```sh
+
+<div id="elementID" class="mm-element animin-revealVert"
+     mm-onMouseoutPlay ="soundToPlay">
+
+     DIV CONTENT
+
+</div>
+
+```
+
+***
+
+**mm-onMouseoverPlay**
+
+Add a sound when the user moves the mouse over of a Murjmation elements
+
+soundToPlay - name of sound to play
+
+```sh
+
+<div id="elementID" class="mm-element animin-revealVert"
+     mm-onMouseoverPlay ="soundToPlay">
+
+     DIV CONTENT
+
+</div>
+
+```
