@@ -19,6 +19,8 @@ soundCallback - callback to be called (optional)
 
 ```
 
+***
+
 **mm-outFinishedSound**
 
 Add a sound and callback (optional) when an element finishes transitioning OUT
@@ -37,6 +39,8 @@ soundCallback - callback to be called (optional)
 </div>
 
 ```
+
+***
 
 **mm-inStartSound**
 
@@ -57,6 +61,8 @@ soundCallback - callback to be called (optional)
 
 ```
 
+***
+
 **mm-outStartSound**
 
 Add a sound and callback (optional) when an element starts transitioning OUT
@@ -75,3 +81,23 @@ soundCallback - callback to be called (optional)
 </div>
 
 ```
+
+***
+
+**mm-onClickPlay**
+
+Add a sound when the user clicks on a Murjmation element
+
+soundToPlay - name of sound to play
+
+```sh
+
+<div id="elementID" class="mm-element animin-revealVert"
+     mm-onClickPlay ="soundToPlay">
+
+     DIV CONTENT
+
+</div>
+
+```
+
