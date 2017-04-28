@@ -33,6 +33,8 @@ PAGE CODE
 </div>
 ```
 
+***
+
 **mm-indelay**
 
 ```sh
@@ -43,6 +45,8 @@ mm-indelay="0.5">
 
 </div>
 ```
+
+***
 
 **mm-outdelay**
 
