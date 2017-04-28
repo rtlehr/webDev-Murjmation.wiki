@@ -5,13 +5,13 @@ A callback is a JavaScript function that exists in the **window** scope that get
 It's important to understand the order the callbacks get called
 
 1. murjmationPageIn
-1. Custom page in callback
+1. mm-pageincallback
 1. murjmationElementIn
-1. custom element in callback
-1. custom element out callback
+1. mm-incallback
 1. murjmationElementOut
-1. Custom page out callback
+1. mm-outcallback
 1. murjmationPageOut
+1. mm-pageoutcallback
 
 ## Course Callbacks 
 
