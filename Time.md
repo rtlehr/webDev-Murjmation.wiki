@@ -67,7 +67,8 @@ controls the amount of time it takes a Murjmation element to transition in
 
 ```sh
 
-<div id="divID" class="mm-element animin-slideInRight mm-animateIn" mm-induration="timeInSeconds">
+<div id="divID" class="mm-element animin-slideInRight mm-animateIn" 
+     mm-induration="timeInSeconds">
 							
      CONTENT
 
@@ -87,7 +88,8 @@ controls the amount of time it takes a Murjmation element to transition out
 
 ```sh
 
-<div id="divID" class="mm-element animin-slideInRight mm-animateIn" mm-outduration="timeInSeconds">
+<div id="divID" class="mm-element animin-slideInRight mm-animateIn" 
+     mm-outduration="timeInSeconds">
 							
      CONTENT
 
