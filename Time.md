@@ -144,3 +144,37 @@ Changes the scale of the time an element moves out. A value of 2 would double th
 **time** {Number} - 0.5 = 50%, 2 = 200% 
 
 ***
+
+**mm-induration**
+
+Overrides the default in duration and sets a custom one
+
+```sh
+<div id="divID" class="mm-element animin-slideInRight mm-animateIn"
+mm-induration="time">
+
+     CONTENT
+
+</div>
+```
+
+**time** {Number} - 1 = One Second 
+
+***
+
+**mm-outduration**
+
+Overrides the default out duration and sets a custom one
+
+```sh
+<div id="divID" class="mm-element animin-slideInRight mm-animateIn"
+mm-outduration="time">
+
+     CONTENT
+
+</div>
+```
+
+**time** {Number} - 1 = One Second 
+
+***
