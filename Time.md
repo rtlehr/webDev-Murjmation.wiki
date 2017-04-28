@@ -59,7 +59,44 @@ mm-outdelay="0.5">
 </div>
 ```
 
+***
+
 **mm-intimescale**
 
+controls the amount of time it takes a Murjmation element to transition in
+
+```sh
+
+<div id="divID" class="mm-element animin-slideInRight mm-animateIn" mm-induration="timeInSeconds">
+							
+     CONTENT
+
+</div>
+
+</div>
+
+```
+
+**timeInSeconds** {Number} - 1 = One second 
+
+***
 
 **mm-outtimescale**
+
+controls the amount of time it takes a Murjmation element to transition out
+
+```sh
+
+<div id="divID" class="mm-element animin-slideInRight mm-animateIn" mm-outduration="timeInSeconds">
+							
+     CONTENT
+
+</div>
+
+</div>
+
+```
+
+**timeInSeconds** {Number} - 1 = One second 
+
+***
