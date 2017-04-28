@@ -2,7 +2,7 @@
 
 **mm-inFinishedSound**
 
-Add a sound and callback (optional) when an element finishes transitioning IN
+Play a sound and callback (optional) when an element finishes transitioning IN
 
 soundToPlay - name of sound to play
 
@@ -23,7 +23,7 @@ soundCallback - callback to be called (optional)
 
 **mm-outFinishedSound**
 
-Add a sound and callback (optional) when an element finishes transitioning OUT
+Play a sound and callback (optional) when an element finishes transitioning OUT
 
 soundToPlay - name of sound to play
 
@@ -44,7 +44,7 @@ soundCallback - callback to be called (optional)
 
 **mm-inStartSound**
 
-Add a sound and callback (optional) when an element starts transitioning IN
+Play a sound and callback (optional) when an element starts transitioning IN
 
 soundToPlay - name of sound to play
 
@@ -65,7 +65,7 @@ soundCallback - callback to be called (optional)
 
 **mm-outStartSound**
 
-Add a sound and callback (optional) when an element starts transitioning OUT
+Play a sound and callback (optional) when an element starts transitioning OUT
 
 soundToPlay - name of sound to play
 
