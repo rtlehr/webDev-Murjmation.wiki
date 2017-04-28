@@ -10,9 +10,9 @@ soundCallback - callback to be called (optional)
 ```sh
 
 <div id="elementID" class="mm-element animin-revealVert"
-          mm-inFinishedSound="soundToPlay,soundCallback">
-          CONTENT
-     </div>
+     mm-inFinishedSound="soundToPlay,soundCallback">
+     CONTENT
+/div>
 
 ```
 
@@ -25,9 +25,9 @@ soundCallback - callback to be called (optional)
 
 ```sh
 
-     <div id="elementID" class="mm-element animin-revealVert"
-          mm-outFinishedSound ="soundToPlay,soundCallback">
-          CONTENT
-     </div>
+<div id="elementID" class="mm-element animin-revealVert"
+     mm-outFinishedSound ="soundToPlay,soundCallback">
+     CONTENT
+</div>
 
 ```
