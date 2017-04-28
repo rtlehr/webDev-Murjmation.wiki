@@ -18,6 +18,8 @@ PAGE CODE
 
 **timeInSeconds** {Number} - 1 = One second 
 
+***
+
 **mm-normalizeDuration** (Page Level)
 
 page level class normalizes the time of the elements.
