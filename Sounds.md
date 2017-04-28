@@ -5,6 +5,7 @@
 Add a sound and callback (optional) when an element finishes transitioning IN
 
 soundToPlay - name of sound to play
+
 soundCallback - callback to be called (optional)
 
 ```sh
@@ -23,6 +24,7 @@ soundCallback - callback to be called (optional)
 Add a sound and callback (optional) when an element finishes transitioning OUT
 
 soundToPlay - name of sound to play
+
 soundCallback - callback to be called (optional)
 
 ```sh
