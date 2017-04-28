@@ -37,3 +37,41 @@ soundCallback - callback to be called (optional)
 </div>
 
 ```
+
+**mm-inStartSound**
+
+Add a sound and callback (optional) when an element starts transitioning IN
+
+soundToPlay - name of sound to play
+
+soundCallback - callback to be called (optional)
+
+```sh
+
+<div id="elementID" class="mm-element animin-revealVert"
+     mm-inStartSound ="soundToPlay,soundCallback">
+
+     DIV CONTENT
+
+/div>
+
+```
+
+**mm-outStartSound**
+
+Add a sound and callback (optional) when an element starts transitioning OUT
+
+soundToPlay - name of sound to play
+
+soundCallback - callback to be called (optional)
+
+```sh
+
+<div id="elementID" class="mm-element animin-revealVert"
+     mm-outStartSound ="soundToPlay,soundCallback">
+
+     DIV CONTENT
+
+</div>
+
+```
