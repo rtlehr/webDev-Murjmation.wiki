@@ -2,6 +2,22 @@
 
 add a delay to the elements in and out transition
 
+**mm-duration**
+
+controls the amount of time it takes for the page to move into its viewable spot
+
+```sh
+
+<div id="controlingNormalizeTime" class="page" mm-duration="timeInSeconds">
+
+PAGE CODE
+
+</div>
+
+```
+
+**timeInSeconds** {Number} - 1 = One second 
+
 **mm-normalizeDuration**
 
 page level class normalizes the time of the elements.
