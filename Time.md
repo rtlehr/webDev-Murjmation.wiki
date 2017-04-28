@@ -2,7 +2,18 @@
 
 add a delay to the elements in and out transition
 
-**mm-normalizeDuration** - page level class normalizes the time of the elements.
+**mm-normalizeDuration**
+
+page level class normalizes the time of the elements.
+
+```sh
+
+<div id="controlingNormalizeTime" class="page mm-normalizeDuration">
+
+PAGE CODE
+
+</div>
+```
 
 **mm-indelay**
 
@@ -30,4 +41,3 @@ mm-outdelay="0.5">
 
 
 **mm-outtimescale**
-
