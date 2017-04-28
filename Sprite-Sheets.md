@@ -1,3 +1,5 @@
+Sprites sheets are a way to add animation to your courses.
+
 **mm-spriteSheet**
 
 Used to play a sprite sheet
