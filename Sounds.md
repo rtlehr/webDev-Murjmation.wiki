@@ -11,7 +11,9 @@ soundCallback - callback to be called (optional)
 
 <div id="elementID" class="mm-element animin-revealVert"
      mm-inFinishedSound="soundToPlay,soundCallback">
-     CONTENT
+
+     DIV CONTENT
+
 /div>
 
 ```
@@ -27,7 +29,9 @@ soundCallback - callback to be called (optional)
 
 <div id="elementID" class="mm-element animin-revealVert"
      mm-outFinishedSound ="soundToPlay,soundCallback">
-     CONTENT
+
+     DIV CONTENT
+
 </div>
 
 ```
