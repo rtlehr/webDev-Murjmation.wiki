@@ -104,7 +104,7 @@ mm-onClickNavigateTo ="divIDOfThePage">
 ```
 **
 
-##Javascript Interaction
+## Javascript Interaction
 
 These are items you can add to javascript function to add interactivity to Murjmation elements
 
@@ -155,5 +155,49 @@ Animate an elements IN transition.
 **animateElementOut(NAME OF ELEMENT)**
 
 Animate an elements OUT transition.
+
+***
+
+## Remove Interactions
+
+NOTE: these will remove the class "clickable" from the element if it exist.
+
+**removeOnClickCallback(ELEMENT NAME)**
+
+Remove a javascript callback to an element
+
+**removeOnClickAnimation(ELEMENT NAME)**
+
+Remove the onClick that runs the transition of an element from another element. 
+
+***
+
+**removeOnClickSound(ELEMENT NAME)**
+
+Remove sound from an element when it is clicked.
+
+***
+
+**removeMouseoverSound(ELEMENT NAME)**
+
+Remove mouse over sound from an element.
+
+***
+
+**removeMouseoutSound(ELEMENT NAME)**
+
+Remove a mouse out sound from an element.
+
+***
+
+**removeAllSound(ELEMENT NAME)**
+
+Remove all sound from an element.
+
+***
+
+**removeOnClick(ELEMENT NAME)**
+
+Remove all clickable events from an element.
 
 ***
