@@ -13,7 +13,7 @@ _NOTE_ - the **idOfElementToAnimate** must be set up with Murjmation transition 
 <div id="iconBlue" class="mm-element animin-fadeIn mm-animateIn"
 mm-animationOnInComplete="idOfElementToAnimate">
 
-<img src="assets/images/iconBlue.png" width="97" height="112" />
+ CONTENT
 							
 </div>
 
@@ -36,7 +36,7 @@ _NOTE_ - the **idOfElementToAnimate** must be set up with Murjmation transition 
 <div id="iconBlue" class="mm-element animin-fadeIn mm-animateIn"
 mm-animationOnInComplete="idOfElementToAnimate">
 
-<img src="assets/images/iconBlue.png" width="97" height="112" />
+ CONTENT
 							
 </div>
 
@@ -55,7 +55,7 @@ to transition more than one element, separate them with a ","
 <div id="iconBlue" class="mm-element animin-fadeIn mm-animateIn" mm-indelay="0.5" mm-duration="2"
 mm-onClickAnimateElement="iconBlue">
 
-<img src="assets/images/iconBlue.png" width="97" height="112" />
+ CONTENT
 							
 </div>
 
@@ -75,7 +75,26 @@ mm-onClickCallback="jsFunctionToCall('this','that',5)"
 <div id="iconBlue" class="mm-element animin-fadeIn mm-animateIn" mm-indelay="0.5" mm-duration="2"
 mm-onClickCallback="jsFunctionToCall">
 
-<img src="assets/images/iconBlue.png" width="97" height="112" />
+ CONTENT
+							
+</div>
+
+```
+
+***
+
+**mm-onClickNavigateTo**
+
+Allows you to navigate to a different page in the course
+sample 
+
+mm-onClickCallback="jsFunctionToCall('this','that',5)"
+```sh
+
+<div id="iconBlue" class="mm-element animin-fadeIn mm-animateIn" mm-indelay="0.5" mm-duration="2"
+mm-onClickNavigateTo ="divIDOfThePage">
+
+ CONTENT
 							
 </div>
 
