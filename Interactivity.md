@@ -166,6 +166,8 @@ NOTE: these will remove the class "clickable" from the element if it exist.
 
 Remove a javascript callback to an element
 
+***
+
 **removeOnClickAnimation(ELEMENT NAME)**
 
 Remove the onClick that runs the transition of an element from another element. 
