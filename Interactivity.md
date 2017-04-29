@@ -1,3 +1,6 @@
+##Attribute interaction
+
+these are attributes you can add to a Murjmation element to add interactivity to it.
 **mm-animationOnInComplete**
 
 Used to chain Murjmation transitions.  When this element is finished it IN transition, then the **idOfElementToAnimate** will transition.
@@ -99,3 +102,30 @@ mm-onClickNavigateTo ="divIDOfThePage">
 </div>
 
 ```
+**
+
+##Javascript Interaction
+
+These are items you can add to javascript function to add interactivity to Murjmation elements
+
+NOTE:</span> these will add the class "clickable" to the element if it does not exist.
+
+**addOnClickCallback(ELEMENT NAME, FUNCTION NAME)**
+
+Add a javascript callback to an element
+
+**addOnClickanimateElement(ELEMENT NAME, ELEMENT TO ANIMATE)**
+
+Transition an element when another element is clicked. 
+
+**addOnClickSound(ELEMENT NAME, SOUND NAME)**
+
+Add sound to an element when it is clicked
+
+**addMouseoverSound(ELEMENT NAME, SOUND NAME)**
+
+Add mouse over sound to an element
+
+**addMouseoutSound(ELEMENT NAME, SOUND NAME)**
+
+Add a mouse out sound to an element
