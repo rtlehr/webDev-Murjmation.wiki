@@ -60,3 +60,23 @@ mm-onClickAnimateElement="iconBlue">
 </div>
 
 ```
+
+***
+
+**mm-onClickCallback**
+
+add a click callback to a javascript function.  You can add attributes by adding a () and separated by ","
+
+sample 
+
+mm-onClickCallback="jsFunctionToCall('this','that',5)"
+```sh
+
+<div id="iconBlue" class="mm-element animin-fadeIn mm-animateIn" mm-indelay="0.5" mm-duration="2"
+mm-onClickCallback="jsFunctionToCall">
+
+<img src="assets/images/iconBlue.png" width="97" height="112" />
+							
+</div>
+
+```
