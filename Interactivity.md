@@ -137,3 +137,21 @@ Add mouse over sound to an element
 **addMouseoutSound(ELEMENT NAME, SOUND NAME)**
 
 Add a mouse out sound to an element
+
+**animateElement(NAME OF ELEMENT)**
+
+toggles IN and OUT animations of an element using it's name. If an element does NOT have both and IN and OUT transition, this well only play the IN animation.
+
+***
+
+**animateElementIn(NAME OF ELEMENT)**
+
+Animate an elements IN transition.
+
+***
+
+**animateElementOut(NAME OF ELEMENT)**
+
+Animate an elements OUT transition.
+
+***
