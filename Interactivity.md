@@ -108,23 +108,31 @@ mm-onClickNavigateTo ="divIDOfThePage">
 
 These are items you can add to javascript function to add interactivity to Murjmation elements
 
-NOTE:</span> these will add the class "clickable" to the element if it does not exist.
+NOTE: these will add the class "clickable" to the element if it does not exist.
 
 **addOnClickCallback(ELEMENT NAME, FUNCTION NAME)**
 
 Add a javascript callback to an element
 
+***
+
 **addOnClickanimateElement(ELEMENT NAME, ELEMENT TO ANIMATE)**
 
 Transition an element when another element is clicked. 
+
+***
 
 **addOnClickSound(ELEMENT NAME, SOUND NAME)**
 
 Add sound to an element when it is clicked
 
+***
+
 **addMouseoverSound(ELEMENT NAME, SOUND NAME)**
 
 Add mouse over sound to an element
+
+***
 
 **addMouseoutSound(ELEMENT NAME, SOUND NAME)**
 
