@@ -2,6 +2,8 @@
 
 Used to chain Murjmation transitions.  When this element is finished it IN transition, then the **idOfElementToAnimate** will transition.
 
+If both an in and out transition exist on the **idOfElementToAnimate** then this will cycle them, if only the IN transition exists, then this will loop it.
+
 _NOTE_ - the **idOfElementToAnimate** must be set up with Murjmation transition to run
 
 ```sh
@@ -20,6 +22,8 @@ mm-animationOnInComplete="idOfElementToAnimate">
 **mm-animationOnOutComplete**
 
 Used to chain Murjmation transitions.  When this element is finished it OUT transition, then the **idOfElementToAnimate** will transition.
+
+If both an in and out transition exist on the **idOfElementToAnimate** then this will cycle them, if only the IN transition exists, then this will loop it.
 
 _NOTE_ - the **idOfElementToAnimate** must be set up with Murjmation transition to run
 
