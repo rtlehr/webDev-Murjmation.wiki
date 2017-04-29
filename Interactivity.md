@@ -4,6 +4,8 @@ Used to chain Murjmation transitions.  When this element is finished it IN trans
 
 If both an in and out transition exist on the **idOfElementToAnimate** then this will cycle them, if only the IN transition exists, then this will loop it.
 
+to transition more than one element, separate them with a ","
+
 _NOTE_ - the **idOfElementToAnimate** must be set up with Murjmation transition to run
 
 ```sh
@@ -25,6 +27,8 @@ Used to chain Murjmation transitions.  When this element is finished it OUT tran
 
 If both an in and out transition exist on the **idOfElementToAnimate** then this will cycle them, if only the IN transition exists, then this will loop it.
 
+to transition more than one element, separate them with a ","
+
 _NOTE_ - the **idOfElementToAnimate** must be set up with Murjmation transition to run
 
 ```sh
@@ -41,6 +45,10 @@ mm-animationOnInComplete="idOfElementToAnimate">
 ***
 
 **mm-onClickAnimateElement**
+
+add a click function to a Murjmation element that will transition another.
+
+to transition more than one element, separate them with a ","
 
 ```sh
 
