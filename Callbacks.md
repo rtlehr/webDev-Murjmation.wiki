@@ -161,7 +161,7 @@ function to be called when a Murjmation element is finished out transitioning
 
 These are Javascript functions that can add a callback to an element using code.
 
-**addOnClickCallback("elementID","functionToCall()","pageName")**
+**addOnClickCallback("elementID","functionToCall","pageName")**
 
 add a click to a Murjmation element
 
